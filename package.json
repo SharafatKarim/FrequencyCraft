@@ -17,7 +17,7 @@
         "@parcel/transformer-jsonld": "^2.16.1",
         "parcel": "^2.16.4",
         "process": "^0.11.10",
-        "shx": "^0.3.2"
+        "shx": "^0.4.0"
     },
     "dependencies": {
         "@cubejs-client/core": "^0.31.0",
